@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.4.3](https://github.com/ZeitOnline/zeit.nightwatch/compare/2.4.2...2.4.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **requests:** redact cookie values that contain commas or spaces ([66c2f72](https://github.com/ZeitOnline/zeit.nightwatch/commit/66c2f72d0a281933db33e27e647ac71a98606fcb))
+* **requests:** redact credentials in logged URLs and headers ([42befd4](https://github.com/ZeitOnline/zeit.nightwatch/commit/42befd4e21543987ec19190cc86ae2655ff4c78a))
+
 ## [2.4.2](https://github.com/ZeitOnline/zeit.nightwatch/compare/2.4.1...2.4.2) (2026-11-17)
 
 
