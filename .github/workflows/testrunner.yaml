@@ -19,7 +19,7 @@ jobs:
           sudo apt-get update &&
           wget "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb" -P /tmp &&
           sudo apt-get install -y "/tmp/google-chrome-stable_current_amd64.deb" -f
-    - uses: nanasess/setup-chromedriver@e913548694400f275b4070efcd90f47dbbc8914c # v3.0.0
+    - uses: nanasess/setup-chromedriver@7e553dedcb968f1fde07d1566c39f3f97ea60b5b # v3.1.0
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
     - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
       with:
